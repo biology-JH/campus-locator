@@ -204,6 +204,12 @@ describe("staffForCodes", () => {
     ]);
   });
 
+  it("adds Nasir Bismah whenever Samantha Nagorcka is teaching", () => {
+    expect(staffForCodes("SN", null, "lesson1")).toEqual([
+      { code: "SN", names: ["Samantha Nagorcka", "Nasir Bismah"] },
+    ]);
+  });
+
   it("resolves art/history, physics/science/coding, DT, and computer science", () => {
     expect(names("LK", "08 VA 3 LK", "lesson1")).toEqual(["Leanne Kingston"]);
     expect(names("LK", "11 HIS 4 LK", "lesson1")).toEqual(["Kelsey Lowe"]);
@@ -538,7 +544,7 @@ describe("staffForCodes", () => {
       { code: "CB", names: ["Craig Billington"] },
     ]);
     expect(resolveCell("A403", "B", "Thursday", "lesson3")).toEqual([
-      { code: "SN", names: ["Samantha Nagorcka"] },
+      { code: "SN", names: ["Samantha Nagorcka", "Nasir Bismah"] },
     ]);
     expect(resolveCell("A407", "B", "Thursday", "lesson3")).toEqual([
       { code: "BG", names: ["Billy Grindley"] },

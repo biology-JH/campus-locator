@@ -44,6 +44,9 @@ export function publicTeacherNames() {
       if (!isHiddenStaffName(name)) names.add(name);
     }
   }
+  for (const name of ["Helen Shing", "Nasir Bismah"]) {
+    if (!isHiddenStaffName(name)) names.add(name);
+  }
   return [...names].sort((left, right) => left.localeCompare(right));
 }
 

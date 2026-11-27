@@ -253,6 +253,7 @@ describe("Teacher Finder directory exclusions and name formatting", () => {
     expect(names).toContain("Kouaho (Guy) Gueye");
     expect(names).toContain("Xinyao (Yoyo) Feng");
     expect(names).toContain("Helen Shing");
+    expect(names).toContain("Nasir Bismah");
     expect(names).not.toContain("Lauren Minnie");
     expect(names).not.toContain("Minnie Lauren");
     expect(names).not.toContain("Gia Baker");

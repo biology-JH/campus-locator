@@ -33,6 +33,9 @@ function normalizeStaffAttributions(attributions: StaffAttribution[]): StaffAttr
     const names = [...new Set(attribution.names
       .map(capitalizeBracketedNames)
       .filter(name => !isExcludedTeacherName(name)))];
+    if (names.includes("Samantha Nagorcka") && !names.includes("Nasir Bismah")) {
+      names.push("Nasir Bismah");
+    }
     return names.length ? [{ ...attribution, names }] : [];
   });
 }
