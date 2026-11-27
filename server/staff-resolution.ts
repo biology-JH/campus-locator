@@ -515,6 +515,10 @@ function applyDisplayOnlyNameCorrections(
     normalizedOccupant.includes(course)
   );
 
+  if (normalizedOccupant === "11IE1MA" || normalizedOccupant === "11IE1SN") {
+    return [{ code: "SHS", names: ["Helen Shing"] }];
+  }
+
   return attributions.map(attribution => {
     const code = normalizeStaffIdentifier(attribution.code);
     if (code === "JB" && normalizedOccupant === "12PT1JB") {

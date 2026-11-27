@@ -150,6 +150,12 @@ describe("staffForCodes", () => {
     checkEveryMatch("11 EA L3 P C", "SHS", "Helen Shing", 6);
     checkEveryMatch("11I E1 M A", "SHS", "Helen Shing", 6);
     checkEveryMatch("11I E1 S N", "SHS", "Helen Shing", 1);
+    expect(staffForCodes("MA", "11IE1 M A", "lesson1")).toEqual([
+      { code: "SHS", names: ["Helen Shing"] },
+    ]);
+    expect(staffForCodes("SN", "11IE1 S N", "lesson1")).toEqual([
+      { code: "SHS", names: ["Helen Shing"] },
+    ]);
     checkEveryMatch("12 PT 1 JB", "SHS", "Helen Shing", 12);
     checkEveryMatch(
       "13 EL L LS M L2 13 EL L LH M L2",
