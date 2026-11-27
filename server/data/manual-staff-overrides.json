@@ -2525,8 +2525,8 @@
       "day": "Monday",
       "period": "lesson1",
       "occupant": "13 EL L LS M L2 13 EL L LH M L2",
-      "code": "LM",
-      "displayName": "Lauren Minnie"
+      "code": "PC",
+      "displayName": "Philip Donald Chiaro"
     },
     {
       "room": "A605",
@@ -2534,8 +2534,8 @@
       "day": "Wednesday",
       "period": "lesson2",
       "occupant": "13 EL L LS M L2 13 EL L LH M L2",
-      "code": "LM",
-      "displayName": "Lauren Minnie"
+      "code": "PC",
+      "displayName": "Philip Donald Chiaro"
     },
     {
       "room": "A605",
@@ -2543,8 +2543,8 @@
       "day": "Thursday",
       "period": "lesson1",
       "occupant": "13 EL L LS M L2 13 EL L LH M L2",
-      "code": "LM",
-      "displayName": "Lauren Minnie"
+      "code": "PC",
+      "displayName": "Philip Donald Chiaro"
     },
     {
       "room": "A605",
@@ -2552,8 +2552,8 @@
       "day": "Monday",
       "period": "lesson1",
       "occupant": "13 EL L LS M L2 13 EL L LH M L2",
-      "code": "LM",
-      "displayName": "Lauren Minnie"
+      "code": "PC",
+      "displayName": "Philip Donald Chiaro"
     },
     {
       "room": "A605",
@@ -2561,8 +2561,8 @@
       "day": "Thursday",
       "period": "lesson6",
       "occupant": "13 EL L LS M L2 13 EL L LH M L2",
-      "code": "LM",
-      "displayName": "Lauren Minnie"
+      "code": "PC",
+      "displayName": "Philip Donald Chiaro"
     },
     {
       "room": "A605",
@@ -2570,8 +2570,8 @@
       "day": "Friday",
       "period": "lesson6",
       "occupant": "13 EL L LS M L2 13 EL L LH M L2",
-      "code": "LM",
-      "displayName": "Lauren Minnie"
+      "code": "PC",
+      "displayName": "Philip Donald Chiaro"
     },
     {
       "room": "A702",
@@ -2950,6 +2950,636 @@
       "occupant": "08 VA 6 JA T",
       "code": "JAT",
       "displayName": "Jacques Alain Thomass"
+    },
+    {
+      "room": "A508",
+      "week": "A",
+      "day": "Thursday",
+      "period": "lesson1",
+      "occupant": "09 EN G3 P C",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A506",
+      "week": "A",
+      "day": "Monday",
+      "period": "lesson3",
+      "occupant": "09 EN G3 P C",
+      "code": "PC",
+      "displayName": "Philip Donald Chiaro"
+    },
+    {
+      "room": "A506",
+      "week": "A",
+      "day": "Monday",
+      "period": "lesson5",
+      "occupant": "09 EN G3 P C",
+      "code": "PC",
+      "displayName": "Philip Donald Chiaro"
+    },
+    {
+      "room": "A506",
+      "week": "A",
+      "day": "Tuesday",
+      "period": "lesson3",
+      "occupant": "09 EN G3 P C",
+      "code": "PC",
+      "displayName": "Philip Donald Chiaro"
+    },
+    {
+      "room": "A506",
+      "week": "A",
+      "day": "Tuesday",
+      "period": "lesson5",
+      "occupant": "09 EN G3 P C",
+      "code": "PC",
+      "displayName": "Philip Donald Chiaro"
+    },
+    {
+      "room": "A506",
+      "week": "A",
+      "day": "Wednesday",
+      "period": "lesson5",
+      "occupant": "09 EN G3 P C",
+      "code": "PC",
+      "displayName": "Philip Donald Chiaro"
+    },
+    {
+      "room": "A506",
+      "week": "A",
+      "day": "Friday",
+      "period": "lesson5",
+      "occupant": "09 EN G3 P C",
+      "code": "PC",
+      "displayName": "Philip Donald Chiaro"
+    },
+    {
+      "room": "A506",
+      "week": "B",
+      "day": "Monday",
+      "period": "lesson6",
+      "occupant": "09 EN G3 P C",
+      "code": "PC",
+      "displayName": "Philip Donald Chiaro"
+    },
+    {
+      "room": "A506",
+      "week": "B",
+      "day": "Wednesday",
+      "period": "lesson2",
+      "occupant": "09 EN G3 P C",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A506",
+      "week": "B",
+      "day": "Thursday",
+      "period": "lesson2",
+      "occupant": "09 EN G3 P C",
+      "code": "PC",
+      "displayName": "Philip Donald Chiaro"
+    },
+    {
+      "room": "A205",
+      "week": "A",
+      "day": "Thursday",
+      "period": "lesson6",
+      "occupant": "09 EN G1 L M",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A506",
+      "week": "B",
+      "day": "Wednesday",
+      "period": "lesson6",
+      "occupant": "09 EN G1 L M",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A506",
+      "week": "B",
+      "day": "Friday",
+      "period": "lesson2",
+      "occupant": "09 EN G1 L M",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A608",
+      "week": "A",
+      "day": "Monday",
+      "period": "lesson3",
+      "occupant": "09 EN G1 L M",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A606",
+      "week": "B",
+      "day": "Monday",
+      "period": "lesson6",
+      "occupant": "09 EN G1 L M",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A605",
+      "week": "A",
+      "day": "Friday",
+      "period": "lesson3",
+      "occupant": "09 EN G1 L M",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A605",
+      "week": "B",
+      "day": "Thursday",
+      "period": "lesson2",
+      "occupant": "09 EN G1 L M",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A601",
+      "week": "A",
+      "day": "Tuesday",
+      "period": "lesson5",
+      "occupant": "09 EN G1 L M",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A601",
+      "week": "A",
+      "day": "Wednesday",
+      "period": "lesson5",
+      "occupant": "09 EN G1 L M",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A601",
+      "week": "A",
+      "day": "Wednesday",
+      "period": "lesson6",
+      "occupant": "09 EN G1 L M",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A506",
+      "week": "A",
+      "day": "Wednesday",
+      "period": "lesson7",
+      "occupant": "11 EA L3 P C",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A506",
+      "week": "A",
+      "day": "Friday",
+      "period": "lesson1",
+      "occupant": "11 EA L3 P C",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A506",
+      "week": "B",
+      "day": "Monday",
+      "period": "lesson2",
+      "occupant": "11 EA L3 P C",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A506",
+      "week": "B",
+      "day": "Thursday",
+      "period": "lesson3",
+      "occupant": "11 EA L3 P C",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A609",
+      "week": "B",
+      "day": "Friday",
+      "period": "lesson1",
+      "occupant": "11 EA L3 P C",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A601",
+      "week": "B",
+      "day": "Tuesday",
+      "period": "lesson4",
+      "occupant": "11 EA L3 P C",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A506",
+      "week": "A",
+      "day": "Monday",
+      "period": "lesson1",
+      "occupant": "09 EN G6 P C",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A506",
+      "week": "A",
+      "day": "Wednesday",
+      "period": "lesson6",
+      "occupant": "09 EN G6 P C",
+      "code": "PC",
+      "displayName": "Philip Donald Chiaro"
+    },
+    {
+      "room": "A506",
+      "week": "A",
+      "day": "Thursday",
+      "period": "lesson5",
+      "occupant": "09 EN G6 P C",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A506",
+      "week": "A",
+      "day": "Friday",
+      "period": "lesson2",
+      "occupant": "09 EN G6 P C",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A506",
+      "week": "B",
+      "day": "Monday",
+      "period": "lesson1",
+      "occupant": "09 EN G6 P C",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A506",
+      "week": "B",
+      "day": "Monday",
+      "period": "lesson5",
+      "occupant": "09 EN G6 P C",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A506",
+      "week": "B",
+      "day": "Wednesday",
+      "period": "lesson3",
+      "occupant": "09 EN G6 P C",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A506",
+      "week": "B",
+      "day": "Thursday",
+      "period": "lesson5",
+      "occupant": "09 EN G6 P C",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A506",
+      "week": "B",
+      "day": "Friday",
+      "period": "lesson6",
+      "occupant": "09 EN G6 P C",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A601",
+      "week": "B",
+      "day": "Tuesday",
+      "period": "lesson1",
+      "occupant": "09 EN G6 P C",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A608",
+      "week": "A",
+      "day": "Tuesday",
+      "period": "lesson6",
+      "occupant": "11I E1 M A",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A608",
+      "week": "A",
+      "day": "Wednesday",
+      "period": "lesson4",
+      "occupant": "11I E1 M A",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A608",
+      "week": "A",
+      "day": "Thursday",
+      "period": "lesson2",
+      "occupant": "11I E1 M A",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A608",
+      "week": "A",
+      "day": "Friday",
+      "period": "lesson6",
+      "occupant": "11I E1 M A",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A608",
+      "week": "B",
+      "day": "Monday",
+      "period": "lesson3",
+      "occupant": "11I E1 M A",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A608",
+      "week": "B",
+      "day": "Tuesday",
+      "period": "lesson3",
+      "occupant": "11I E1 M A",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A407",
+      "week": "B",
+      "day": "Friday",
+      "period": "lesson3",
+      "occupant": "11I E1 S N",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A201",
+      "week": "A",
+      "day": "Monday",
+      "period": "mentor",
+      "occupant": "12 PT 1 JB",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A201",
+      "week": "A",
+      "day": "Tuesday",
+      "period": "mentor",
+      "occupant": "12 PT 1 JB",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A201",
+      "week": "A",
+      "day": "Wednesday",
+      "period": "mentor",
+      "occupant": "12 PT 1 JB",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A201",
+      "week": "A",
+      "day": "Thursday",
+      "period": "mentor",
+      "occupant": "12 PT 1 JB",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A201",
+      "week": "A",
+      "day": "Thursday",
+      "period": "lesson7",
+      "occupant": "12 PT 1 JB",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A201",
+      "week": "A",
+      "day": "Friday",
+      "period": "mentor",
+      "occupant": "12 PT 1 JB",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A201",
+      "week": "B",
+      "day": "Monday",
+      "period": "mentor",
+      "occupant": "12 PT 1 JB",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A201",
+      "week": "B",
+      "day": "Tuesday",
+      "period": "mentor",
+      "occupant": "12 PT 1 JB",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A201",
+      "week": "B",
+      "day": "Wednesday",
+      "period": "mentor",
+      "occupant": "12 PT 1 JB",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A201",
+      "week": "B",
+      "day": "Thursday",
+      "period": "mentor",
+      "occupant": "12 PT 1 JB",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A201",
+      "week": "B",
+      "day": "Thursday",
+      "period": "lesson7",
+      "occupant": "12 PT 1 JB",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A201",
+      "week": "B",
+      "day": "Friday",
+      "period": "mentor",
+      "occupant": "12 PT 1 JB",
+      "code": "SHS",
+      "displayName": "Helen Shing"
+    },
+    {
+      "room": "A605",
+      "week": "A",
+      "day": "Friday",
+      "period": "lesson1",
+      "occupant": "11 EL L5 L M",
+      "code": "PC",
+      "displayName": "Philip Donald Chiaro"
+    },
+    {
+      "room": "A605",
+      "week": "B",
+      "day": "Monday",
+      "period": "lesson2",
+      "occupant": "11 EL L5 L M",
+      "code": "PC",
+      "displayName": "Philip Donald Chiaro"
+    },
+    {
+      "room": "A605",
+      "week": "B",
+      "day": "Tuesday",
+      "period": "lesson4",
+      "occupant": "11 EL L5 L M",
+      "code": "PC",
+      "displayName": "Philip Donald Chiaro"
+    },
+    {
+      "room": "A605",
+      "week": "B",
+      "day": "Thursday",
+      "period": "lesson3",
+      "occupant": "11 EL L5 L M",
+      "code": "PC",
+      "displayName": "Philip Donald Chiaro"
+    },
+    {
+      "room": "A605",
+      "week": "B",
+      "day": "Friday",
+      "period": "lesson1",
+      "occupant": "11 EL L5 L M",
+      "code": "PC",
+      "displayName": "Philip Donald Chiaro"
+    },
+    {
+      "room": "A601",
+      "week": "A",
+      "day": "Wednesday",
+      "period": "lesson7",
+      "occupant": "11 EL L5 L M",
+      "code": "PC",
+      "displayName": "Philip Donald Chiaro"
+    },
+    {
+      "room": "A605",
+      "week": "A",
+      "day": "Monday",
+      "period": "lesson7",
+      "occupant": "12 EL LH L1 L M",
+      "code": "MA",
+      "displayName": "Amulya Malaki"
+    },
+    {
+      "room": "A605",
+      "week": "A",
+      "day": "Tuesday",
+      "period": "lesson7",
+      "occupant": "12 EL LH L1 L M",
+      "code": "MA",
+      "displayName": "Amulya Malaki"
+    },
+    {
+      "room": "A605",
+      "week": "A",
+      "day": "Wednesday",
+      "period": "lesson3",
+      "occupant": "12 EL LH L1 L M",
+      "code": "MA",
+      "displayName": "Amulya Malaki"
+    },
+    {
+      "room": "A605",
+      "week": "A",
+      "day": "Thursday",
+      "period": "lesson2",
+      "occupant": "12 EL LH L1 L M",
+      "code": "MA",
+      "displayName": "Amulya Malaki"
+    },
+    {
+      "room": "A605",
+      "week": "A",
+      "day": "Friday",
+      "period": "lesson6",
+      "occupant": "12 EL LH L1 L M",
+      "code": "MA",
+      "displayName": "Amulya Malaki"
+    },
+    {
+      "room": "A605",
+      "week": "B",
+      "day": "Monday",
+      "period": "lesson3",
+      "occupant": "12 EL LH L1 L M",
+      "code": "MA",
+      "displayName": "Amulya Malaki"
+    },
+    {
+      "room": "A605",
+      "week": "B",
+      "day": "Tuesday",
+      "period": "lesson7",
+      "occupant": "12 EL LH L1 L M",
+      "code": "MA",
+      "displayName": "Amulya Malaki"
+    },
+    {
+      "room": "A605",
+      "week": "B",
+      "day": "Thursday",
+      "period": "lesson1",
+      "occupant": "12 EL LH L1 L M",
+      "code": "MA",
+      "displayName": "Amulya Malaki"
+    },
+    {
+      "room": "A605",
+      "week": "B",
+      "day": "Friday",
+      "period": "lesson3",
+      "occupant": "12 EL LH L1 L M",
+      "code": "MA",
+      "displayName": "Amulya Malaki"
     }
   ]
 }

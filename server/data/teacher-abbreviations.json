@@ -1,7 +1,7 @@
 {
   "sourceFile": "teacherabbreviation.xlsx",
-  "staffCount": 141,
-  "uniqueCodeCount": 128,
+  "staffCount": 142,
+  "uniqueCodeCount": 129,
   "staff": [
     {
       "code": "AK",
@@ -707,6 +707,11 @@
       "code": "E2",
       "sourceName": "EXTERNAL COVER 2",
       "displayName": "2 External Cover"
+    },
+    {
+      "code": "SHS",
+      "sourceName": "SHING Helen",
+      "displayName": "Helen Shing"
     }
   ],
   "byCode": {
@@ -1528,6 +1533,12 @@
       {
         "displayName": "Yuyang (Yosef) Zhou",
         "sourceName": "ZHOU Yuyang (Yosef)"
+      }
+    ],
+    "SHS": [
+      {
+        "displayName": "Helen Shing",
+        "sourceName": "SHING Helen"
       }
     ]
   }

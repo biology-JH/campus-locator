@@ -85,7 +85,7 @@ describe("staffForCodes", () => {
     expect(names("VT", "Sa bret oot h5 V T", "lesson5")).toEqual(["Vaishali Tanna"]);
   });
 
-  it("maps all 12 exact 12 PT 1 JB timetable entries to Gia Baker", () => {
+  it("maps all 12 exact 12 PT 1 JB timetable entries to Helen Shing", () => {
     const matchingEntries = timetableData.rooms.flatMap(room =>
       room.schedule
         .filter(entry => entry.occupant?.trim().toUpperCase() === "12 PT 1 JB")
@@ -101,12 +101,11 @@ describe("staffForCodes", () => {
           entry.period as PeriodId,
           { roomNumber: room.room, week: entry.week, day: entry.day }
         )
-      ).toEqual([{ code: "JB", names: ["Gia Baker"] }]);
+      ).toEqual([{ code: "SHS", names: ["Helen Shing"] }]);
     }
   });
 
-  it("adds Gia Baker as a co-teacher everywhere Lauren Minnie resolves", () => {
-    let laurenSlots = 0;
+  it("never renders either Minnie name order or Gia Baker in timetable attributions", () => {
     for (const room of timetableData.rooms) {
       for (const entry of room.schedule) {
         const staff = staffForCodes(
@@ -115,15 +114,94 @@ describe("staffForCodes", () => {
           entry.period as PeriodId,
           { roomNumber: room.room, week: entry.week, day: entry.day }
         );
-        for (const attribution of staff) {
-          if (attribution.names.includes("Lauren Minnie")) {
-            laurenSlots += 1;
-            expect(attribution.names).toContain("Gia Baker");
-          }
-        }
+        const names = staff.flatMap(attribution => attribution.names);
+        expect(names).not.toEqual(expect.arrayContaining([
+          "Lauren Minnie",
+          "Minnie Lauren",
+          "Gia Baker",
+        ]));
       }
     }
-    expect(laurenSlots).toBeGreaterThan(0);
+    expect(names("LM", "09 EN G1 L M", "lesson1")).toEqual([]);
+  });
+
+  it("applies all requested exact class assignments and preserves the stated exceptions", () => {
+    const checkEveryMatch = (
+      occupant: string,
+      code: string,
+      displayName: string,
+      expectedCount: number,
+    ) => {
+      const matches = timetableData.rooms.flatMap(room =>
+        room.schedule
+          .filter(entry => entry.occupant === occupant)
+          .map(entry => ({ room, entry }))
+      );
+      expect(matches, occupant).toHaveLength(expectedCount);
+      for (const { room, entry } of matches) {
+        expect(
+          resolveCell(room.room, entry.week, entry.day, entry.period as PeriodId),
+          `${occupant} at ${room.room} ${entry.week} ${entry.day} ${entry.period}`,
+        ).toEqual([{ code, names: [displayName] }]);
+      }
+    };
+
+    checkEveryMatch("09 EN G1 L M", "SHS", "Helen Shing", 10);
+    checkEveryMatch("11 EA L3 P C", "SHS", "Helen Shing", 6);
+    checkEveryMatch("11I E1 M A", "SHS", "Helen Shing", 6);
+    checkEveryMatch("11I E1 S N", "SHS", "Helen Shing", 1);
+    checkEveryMatch("12 PT 1 JB", "SHS", "Helen Shing", 12);
+    checkEveryMatch(
+      "13 EL L LS M L2 13 EL L LH M L2",
+      "PC",
+      "Philip Donald Chiaro",
+      6,
+    );
+    checkEveryMatch("11 EL L5 L M", "PC", "Philip Donald Chiaro", 6);
+    checkEveryMatch("12 EL LH L1 L M", "MA", "Amulya Malaki", 9);
+
+    const g6Entries = timetableData.rooms.flatMap(room =>
+      room.schedule
+        .filter(entry => entry.occupant === "09 EN G6 P C")
+        .map(entry => ({ room, entry }))
+    );
+    expect(g6Entries).toHaveLength(10);
+    for (const { room, entry } of g6Entries) {
+      const isPhilipException =
+        entry.week === "A" &&
+        entry.day === "Wednesday" &&
+        entry.period === "lesson6";
+      expect(
+        resolveCell(room.room, entry.week, entry.day, entry.period as PeriodId),
+      ).toEqual([
+        isPhilipException
+          ? { code: "PC", names: ["Philip Donald Chiaro"] }
+          : { code: "SHS", names: ["Helen Shing"] },
+      ]);
+    }
+
+    const g3Entries = timetableData.rooms.flatMap(room =>
+      room.schedule
+        .filter(entry => entry.occupant === "09 EN G3 P C")
+        .map(entry => ({ room, entry }))
+    );
+    expect(g3Entries).toHaveLength(10);
+    for (const { room, entry } of g3Entries) {
+      const isHelenSlot =
+        (entry.week === "A" && entry.day === "Thursday" && entry.period === "lesson1") ||
+        (entry.week === "B" && entry.day === "Wednesday" && entry.period === "lesson2");
+      expect(
+        resolveCell(room.room, entry.week, entry.day, entry.period as PeriodId),
+      ).toEqual([
+        isHelenSlot
+          ? { code: "SHS", names: ["Helen Shing"] }
+          : { code: "PC", names: ["Philip Donald Chiaro"] },
+      ]);
+    }
+
+    expect(resolveCell("A506", "A", "Wednesday", "lesson6")).toEqual([
+      { code: "PC", names: ["Philip Donald Chiaro"] },
+    ]);
   });
 
   it("resolves art/history, physics/science/coding, DT, and computer science", () => {
@@ -228,7 +306,7 @@ describe("staffForCodes", () => {
       { code: "HY", names: ["Hazel Yuen"] },
     ]);
     expect(resolveCell("A605", "A", "Monday", "lesson1")).toEqual([
-      { code: "LM", names: ["Lauren Minnie", "Gia Baker"] },
+      { code: "PC", names: ["Philip Donald Chiaro"] },
     ]);
     expect(names("FG", "12 EN GH L1 F G", "lesson1")).toEqual(["Gareth Flint"]);
     expect(names("MA", "13 EN GH L1 M A", "lesson1")).toEqual([
@@ -414,15 +492,11 @@ describe("staffForCodes", () => {
         details.staff
           ? details.staff.map(assignment => ({
               code: assignment.code,
-              names: assignment.displayName === "Lauren Minnie"
-                ? ["Lauren Minnie", "Gia Baker"]
-                : [assignment.displayName],
+              names: [assignment.displayName],
             }))
           : [{
               code: details.code,
-              names: details.displayName === "Lauren Minnie"
-                ? ["Lauren Minnie", "Gia Baker"]
-                : [details.displayName],
+              names: [details.displayName],
             }]
       );
     }

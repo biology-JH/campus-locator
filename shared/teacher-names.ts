@@ -10,6 +10,9 @@ const EXCLUDED_TEACHER_NAMES = new Set([
   "paul lo",
   "robert kitney",
   "robert kitley",
+  "lauren minnie",
+  "minnie lauren",
+  "gia baker",
 ]);
 
 /** Capitalizes the first Unicode letter within each parenthetical segment. */
