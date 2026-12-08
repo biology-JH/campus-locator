@@ -85,6 +85,30 @@ describe("staffForCodes", () => {
     expect(names("VT", "Sa bret oot h5 V T", "lesson5")).toEqual(["Vaishali Tanna"]);
   });
 
+  it("transfers only the three requested Alison/Awing/Ingrid CUG groups", () => {
+    const transfers = [
+      { occupant: "10 CU G9 H A", oldCode: "HA", code: "LA", name: "Awing Lui" },
+      { occupant: "12 CU G4 LA", oldCode: "LA", code: "HA", name: "Alison Hung" },
+      { occupant: "10 CU G7 H A", oldCode: "HA", code: "IVL", name: "Ingrid Lucia Luk Van" },
+    ];
+    for (const transfer of transfers) {
+      const expected = [{ code: transfer.code, names: [transfer.name] }];
+      // Live records can still have the previous teacher code or a moved room.
+      expect(staffForCodes(transfer.oldCode, transfer.occupant, "lesson2")).toEqual(expected);
+      const matches = timetableData.rooms.flatMap(room => room.schedule
+        .filter(entry => entry.occupant === transfer.occupant)
+        .map(entry => ({ room, entry })));
+      expect(matches).toHaveLength(1);
+      for (const { room, entry } of matches) {
+        expect(entry.staffCodes).toEqual([transfer.code]);
+        expect(resolveCell(room.room, entry.week, entry.day, entry.period as PeriodId)).toEqual(expected);
+      }
+    }
+    expect(names("HA", "10 CU G8 H A", "lesson2")).toEqual(["Alison Hung"]);
+    expect(names("LA", "12 CU G5 LA", "lesson2")).toEqual(["Awing Lui"]);
+    expect(names("IVL", "10 CU G6 IVL", "lesson2")).toEqual(["Ingrid Lucia Luk Van"]);
+  });
+
   it("maps all 12 exact 12 PT 1 JB timetable entries to Helen Shing", () => {
     const matchingEntries = timetableData.rooms.flatMap(room =>
       room.schedule

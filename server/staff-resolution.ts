@@ -519,6 +519,18 @@ function applyDisplayOnlyNameCorrections(
     return [{ code: "SHS", names: ["Helen Shing"] }];
   }
 
+  // Match the class group, not its old teacher suffix or database staff code.
+  const cugGroup = normalizedOccupant.match(/^(10CUG9|12CUG4|10CUG7)(?:[A-Z]+)?$/)?.[1];
+  if (cugGroup === "10CUG9") {
+    return [{ code: "LA", names: ["Awing Lui"] }];
+  }
+  if (cugGroup === "12CUG4") {
+    return [{ code: "HA", names: ["Alison Hung"] }];
+  }
+  if (cugGroup === "10CUG7") {
+    return [{ code: "IVL", names: ["Ingrid Lucia Luk Van"] }];
+  }
+
   return attributions.map(attribution => {
     const code = normalizeStaffIdentifier(attribution.code);
     if (code === "JB" && normalizedOccupant === "12PT1JB") {
